@@ -1,5 +1,11 @@
 # LinguaVoice — AI Language & Voice Translator
 
+[![CI](https://github.com/Mdunusana/Language_translator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mdunusana/Language_translator/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java-21-blue)
+![Spring Boot 3.5](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-F7DF1E)
+![MySQL 8](https://img.shields.io/badge/MySQL-8-4479A1)
+
 LinguaVoice is a full-stack web application for talking across languages. You **speak or type**, it **translates**, and it **reads the translation aloud**. It supports English, Afrikaans, isiZulu, isiXhosa and eight other languages.
 
 ![LinguaVoice landing page](docs/screenshots/landing.png)
@@ -195,7 +201,7 @@ cd frontend && npm test
 
 **50 frontend tests** cover form validation, API error handling, the session and open-redirect protection, microphone-permission errors, audio playback and WAV encoding.
 
-No test needs MySQL, Docker or a paid API. See **[docs/TESTING.md](docs/TESTING.md)**.
+No test needs MySQL, Docker or a paid API. GitHub Actions runs both suites on every push (see `.github/workflows/ci.yml`). See **[docs/TESTING.md](docs/TESTING.md)**.
 
 ## Security
 - Passwords are hashed with BCrypt (cost 12) and never returned. The same message and timing are given for an unknown email and a wrong password.
